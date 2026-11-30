@@ -464,18 +464,22 @@ Run this command when the corresponding `tests/` directory is included in the re
 
 ---
 
-## 13. Team Contributions
+## 13. Team Members & Contributions
 
-This project was developed collaboratively as a four-member group case study.
+ZipLite was collaboratively developed by a team of four members, with each member responsible for implementing a specific component of the Huffman Coding system.
 
-| Team Member | Responsibility |
-|---|---|
-| Akhila Anish Das | Part A – Frequency Counter |
-| Sanika Gorakhnath Kangane | Part B – Priority Queue |
-| Shobit Saroj | Part C – Code Tree Builder |
-| Tanish Ramesh Suvarna | Part D – Encoder / Decoder and Integration |
+| Team Member | GitHub Profile | Contribution |
+|---|---|---|
+| **Akhila Anish Das** | [@AkhilaAnishDas](https://github.com/AkhilaAnishDas) | Part A – Frequency Counter |
+| **Sanika Gorakhnath Kangane** | [@sanikakangane](https://github.com/sanikakangane) | Part B – Priority Queue |
+| **Shobit Saroj** | [@sarojshobit2007-web](https://github.com/sarojshobit2007-web) | Part C – Code Tree Builder |
+| **Tanish Ramesh Suvarna** | [@TanishRS](https://github.com/TanishRS) | Part D – Encoder / Decoder and Integration |
 
-Each component contributes to the overall Huffman coding workflow, and all four components are integrated into one application.
+### Team Collaboration
+
+Each member contributed to the development of their assigned component, followed by integration into a unified, menu-driven application.
+
+The collaboration demonstrates teamwork, data structure implementation, algorithmic problem-solving, and software integration.
 
 ---
 
